@@ -44,6 +44,7 @@ ID,English/Anglais,French/Français,Type,Notify_Organisation_ID,Email_Domain
 001I9000005Ho3zIAC,Department not listed,Ministère n’est pas répertorié,GC Department,,
 001I9000004Vt5lIAC,Department of Finance Canada,Ministère des Finances Canada,GC Department,,fin.gc.ca
 001I9000004Vt5mIAC,Department of Justice Canada,Ministère de la Justice Canada,GC Department,722a631f-bcfd-484c-9243-8c3e715f6334,justice.gc.ca
+000000000000DTCTNC,Digital Transformation Canada,Transformation numérique Canada,GC Department,,dtc-tnc.gc.ca
 001I9000004Vt5nIAC,Elections Canada,Élections Canada,GC Department,ba7a98ee-f508-4263-978c-7c228cf48e4d,elections.ca
 001I9000004Vt5oIAC,Employment and Social Development Canada,Emploi et Développement social Canada,GC Department,5370de8a-a876-4ef0-ab3a-9436891f36b5,hrsdc-rhdcc.gc.ca
 001I9000004Vt5pIAC,Environment and Climate Change Canada,Environnement et Changement climatique Canada,GC Department,f4602a8b-1cde-425c-9bd8-16cbc8ac6aae,ec.gc.ca
